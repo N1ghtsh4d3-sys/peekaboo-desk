@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+* {
+    box-sizing: border-box;
+}
+body {
+     margin: 0;
+    padding: 6px 20px 6px 150px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#02310b ;
+    color: #ffffff;
+    font-family: 'Lucida Sans', 'Indie Flower', Verdana, sans-serif;
+   text-align: center;
+}
+    header h1,
+    header p,
+    footer p {
+        margin: 7px 0;
+    }
+
+    .drawer {
+    display: none;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 90px;
+    height: 25vh;
+    background: #156706;
+    color: #fff768;
+    border: 3px solid #fff768;
+    padding: 8px 3px;
+    text-align: left;
+}
+
+aside h2 {
+    margin: 0 0 12px;
+}
+ 
+aside a {
+    display: block;
+    margin-top: 1px;
+    padding: 2px 2px;
+    color: #fff768;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+aside a:hover {
+    background: #fff768;
+    color: #156706;
+}
+
+ main {
+    position: relative;
+    width: 460px;
+    height: 260px;
+    margin: 170px auto;
+ }
+    section {
+    position: relative;
+    z-index: 2;
+    width: 80%;
+    height: 80%;
+    padding-top: 20px;
+    background-color: #41f200;
+    background-image: url("https://www.transparenttextures.com/patterns/black-linen.png");
+    border: 7px solid #083607;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.notebook {
+    width: 170px;
+    height: 205px;
+    margin: 0 auto;
+    background-color: #41f200;
+    border-left: 6px solid #083607;
+    padding: 34px 16px 20px 22px;
+    transform: rotate(-3deg);
+    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+.notebook h2 {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+}
+.notebook p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 24px;
+}
