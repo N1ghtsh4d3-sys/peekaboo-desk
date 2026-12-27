@@ -5,7 +5,7 @@
 body {
      margin: 0;
     padding: 6px 20px 6px 150px;
-    min-height: 100vh;
+    min-height: 150vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -17,8 +17,9 @@ body {
 }
     header h1,
     header p,
+    blockquote,
     footer p {
-        margin: 7px 0;
+        margin: 0px 0px 0px;
     }
 
 aside {
@@ -56,13 +57,13 @@ aside a:hover {
     position: relative;
     width: 460px;
     height: 260px;
-    margin: 170px auto;
+    margin: 100px auto;
  }
     section {
     position: relative;
     z-index: 2;
     width: 100%;
-    height: 100%;
+    height: 350px;
     padding-top: 20px;
     background-color: #41f200;
     background-image: url("https://www.transparenttextures.com/patterns/black-linen.png");
@@ -71,8 +72,8 @@ aside a:hover {
 }
 
 .notebook {
-    width: 170px;
-    height: 200px;
+    width: 230px;
+    height: 270px;
     margin: 0 auto;
     background-color: #41f200;
     border-left: 6px solid #083607;
@@ -101,11 +102,11 @@ aside a:hover {
 }
 
 #top-drawer {
-    top: -28px;
-    left: 8%;
+    top: -24px;
+    left: 20%;
     width: 300px;
-    height: 210px;
-    padding-top: 30px;
+    height: 200px;
+    padding-top: 15px;
 }
 
 #top-drawer:hover { 
@@ -113,9 +114,9 @@ aside a:hover {
 }
 #left-drawer {
     top: 25px;
-    left: -28px;
+    left: -24px;
     width: 200px;
-    height: 205px;
+    height: 280px;
     padding-left: 20px;
     padding-right: 20px;
 }
@@ -125,7 +126,7 @@ aside a:hover {
 
 article,
 figure {
-    margin: 0;
+    margin: 0px;
     padding: 8px;
     background: #ffffbe;
     font-size: 1rem;
@@ -134,7 +135,7 @@ figure {
 
 article h2,
 article p {
-    margin: 0 0 6px;
+    margin: 0px 0 6px;
 }
 
 article h2 {
@@ -149,9 +150,10 @@ ul {
 
 figure img {
     width: 100%;
-    height: 95px;
+    height: 100%;
     object-fit: cover;
     display: block;
+    border: 3px solid #083607;
 }
 
 figcaption {
@@ -161,15 +163,50 @@ figcaption {
 }
 
 .song {
-    margin: 8px 0 0;
+    margin: 0px 0px 0px;
 }
 
 .song a {
     display: inline-block;
-    padding: 5px 10px;
+    padding: 1px 1px;
     background: hwb(0 100% 0%);
     color: #154701;
     text-decoration: none;
     font-weight: bold;
-    font-size: 1 rem;
+    font-size: 0.8rem;
+    border: 3px solid #154701;
+}
+blockquote h2 {
+    margin: 10px;
+    padding: 1;
+}
+blockquote {
+    margin: 10px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    background: #ffffbe;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: 3px solid #083607;
+}
+
+footer {
+    margin-top: 130px;
+    padding: 10px;
+    background: #ffffbe;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    border: 3px solid #083607;
+}
+
+header {
+    margin: 25px;
+    background: #f5f5bd;
+    border: 5px solid #274b26; 
+    padding: 10px;
+    margin-bottom: 125px;
+    text-align: center;
+    font-weight: bold;
 }
