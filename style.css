@@ -11,7 +11,7 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color:#02310b ;
-    color: #ffffff;
+    color: #014800;
     font-family: 'Lucida Sans', 'Indie Flower', Verdana, sans-serif;
    text-align: center;
 }
@@ -20,10 +20,6 @@ body {
     footer p {
         margin: 7px 0;
     }
-
-    .drawer {
-    display: none;
-}
 
 aside {
     position: fixed;
@@ -65,8 +61,8 @@ aside a:hover {
     section {
     position: relative;
     z-index: 2;
-    width: 80%;
-    height: 80%;
+    width: 100%;
+    height: 100%;
     padding-top: 20px;
     background-color: #41f200;
     background-image: url("https://www.transparenttextures.com/patterns/black-linen.png");
@@ -76,7 +72,7 @@ aside a:hover {
 
 .notebook {
     width: 170px;
-    height: 205px;
+    height: 200px;
     margin: 0 auto;
     background-color: #41f200;
     border-left: 6px solid #083607;
@@ -85,11 +81,95 @@ aside a:hover {
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
 }
 .notebook h2 {
-    margin: 0 0 12px;
+    margin: 0 0 13px;
     font-size: 1.3rem;
 }
 .notebook p {
     margin: 0;
-    font-size: 0.95rem;
-    line-height: 24px;
+    font-size: 1 rem;
+    line-height: 20px;
+}
+
+.drawer {
+    position: absolute;
+    z-index: 1;
+    padding: 10px;
+    background-color: #ffffbe;
+    border: 4px solid #083607;
+    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.4);
+    transition: transform 0.5s ease;
+}
+
+#top-drawer {
+    top: -28px;
+    left: 8%;
+    width: 300px;
+    height: 210px;
+    padding-top: 30px;
+}
+
+#top-drawer:hover { 
+    transform: translateY(-200px);    
+}
+#left-drawer {
+    top: 25px;
+    left: -28px;
+    width: 200px;
+    height: 205px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+#left-drawer:hover { 
+    transform: translateX(-180px);    
+}
+
+article,
+figure {
+    margin: 0;
+    padding: 8px;
+    background: #ffffbe;
+    font-size: 1rem;
+    font-weight:bold;
+}
+
+article h2,
+article p {
+    margin: 0 0 6px;
+}
+
+article h2 {
+    font-size: 1.3rem;
+}
+
+ul {
+    margin: 0;
+    padding-left: 45px;
+    text-align: left;
+}
+
+figure img {
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    font-size: 1rem;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.song {
+    margin: 8px 0 0;
+}
+
+.song a {
+    display: inline-block;
+    padding: 5px 10px;
+    background: hwb(0 100% 0%);
+    color: #154701;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1 rem;
 }
